@@ -17,6 +17,8 @@ Minimum Spanning tree, Red/Black, Balanced, Height, Width,
 ___________________________________
 Algorithms
 
+Searching, Sorting, Storing, Traversing, Processing, Filtering
+
 Sorting
 
 Searching - Depth First Search, Breadth First Search
