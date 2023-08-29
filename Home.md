@@ -1,6 +1,6 @@
 Welcome to the DataStructures wiki!
 
-Data Structures - List, Stacks, Queues, Graphs, Trees, Dictionary, Complex
+Data Structures - List, Stacks, Queues, Graphs, Trees, Heap, Dictionary, Complex
 
 /////
 List
